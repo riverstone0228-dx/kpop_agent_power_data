@@ -309,39 +309,39 @@ apple,991663287,アイナ・ジ・エンド,,,,unmatched,2026-07-26,2026-11-23,e
 apple,99320,Brenda Lee,,,,unmatched,2026-11-25,2026-12-09,no_master_match
 apple,996166916,Anuel AA,,,,unmatched,2026-11-28,2026-11-29,no_master_match
 apple,996833778,엔플라잉,,,,unmatched,2026-10-16,2026-10-23,empty_name
-line,mi00000000001d1ca5,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-08-21,2026-12-14,exact_name
-line,mi00000000006df3a8,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-07-26,2026-12-14,exact_name
-line,mi00000000006e0a46,G-DRAGON (from BIGBANG),,,,unmatched,2026-12-06,2026-12-14,no_master_match
+line,mi00000000001d1ca5,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-08-21,2026-12-15,exact_name
+line,mi00000000006df3a8,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-07-26,2026-12-15,exact_name
+line,mi00000000006e0a46,G-DRAGON (from BIGBANG),,,,unmatched,2026-12-06,2026-12-15,no_master_match
 line,mi000000000ba3ad96,TWICE,TWICE,artist_master.csv,JYP,confirmed,2026-07-26,2026-11-16,exact_name
-line,mi000000000d88926b,BLACKPINK,BLACKPINK,artist_master.csv,YG,confirmed,2026-07-26,2026-12-14,exact_name
-line,mi000000000dcc9b82,BTS,BTS,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi000000000d88926b,BLACKPINK,BLACKPINK,artist_master.csv,YG,confirmed,2026-07-26,2026-12-15,exact_name
+line,mi000000000dcc9b82,BTS,BTS,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi000000000e5399ab,Bestie,,,,unmatched,2026-09-09,2026-11-19,no_master_match
 line,mi000000000ef967fe,NCT 127,NCT 127,artist_master.csv,SM,confirmed,2026-08-25,2026-08-31,exact_name
 line,mi000000000f16e3fd,Red Velvet,Red Velvet,artist_master.csv,SM,confirmed,2026-08-04,2026-08-09,exact_name
-line,mi000000000f1d2791,BLACKPINK,BLACKPINK,artist_master.csv,YG,confirmed,2026-07-26,2026-12-14,exact_name
-line,mi000000000f4acc06,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-08-20,2026-12-14,exact_name
+line,mi000000000f1d2791,BLACKPINK,BLACKPINK,artist_master.csv,YG,confirmed,2026-07-26,2026-12-15,exact_name
+line,mi000000000f4acc06,BIGBANG,BIGBANG,artist_master.csv,YG,confirmed,2026-08-20,2026-12-15,exact_name
 line,mi000000000f9e5648,NCT DREAM,NCT DREAM,artist_master.csv,SM,confirmed,2026-11-09,2026-11-17,exact_name
 line,mi00000000100b2799,TWICE,TWICE,artist_master.csv,JYP,confirmed,2026-07-26,2026-11-14,exact_name
 line,mi000000001037d473,WayV,WayV,artist_master.csv,SM,confirmed,2026-08-11,2026-08-13,exact_name
-line,mi00000000104d78a7,TOMORROW X TOGETHER,TOMORROW X TOGETHER,artist_master.csv,HYBE,confirmed,2026-08-04,2026-12-14,exact_name
+line,mi00000000104d78a7,TOMORROW X TOGETHER,TOMORROW X TOGETHER,artist_master.csv,HYBE,confirmed,2026-08-04,2026-12-15,exact_name
 line,mi0000000010968b0d,MINHO,,,,unmatched,2026-09-08,2026-09-14,no_master_match
 line,mi0000000010de3a50,U-KNOW,,,,unmatched,2026-07-26,2026-07-27,no_master_match
 line,mi000000001171d196,Stray Kids,Stray Kids,artist_master.csv,JYP,confirmed,2026-07-26,2026-11-16,exact_name
 line,mi0000000014304689,MAX CHANGMIN,,,,unmatched,2026-10-20,2026-10-25,no_master_match
-line,mi000000001430aa2e,ENHYPEN,ENHYPEN,artist_master.csv,HYBE,confirmed,2026-08-21,2026-12-14,exact_name
+line,mi000000001430aa2e,ENHYPEN,ENHYPEN,artist_master.csv,HYBE,confirmed,2026-08-21,2026-12-15,exact_name
 line,mi0000000014a6be55,TREASURE,TREASURE,artist_master.csv,YG,confirmed,2026-11-02,2026-11-30,exact_name
-line,mi0000000017113f33,Stray Kids,Stray Kids,artist_master.csv,JYP,confirmed,2026-11-08,2026-12-14,exact_name
-line,mi0000000019287cae,LE SSERAFIM,LE SSERAFIM,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi0000000017113f33,Stray Kids,Stray Kids,artist_master.csv,JYP,confirmed,2026-11-08,2026-12-15,exact_name
+line,mi0000000019287cae,LE SSERAFIM,LE SSERAFIM,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi0000000019cd0d76,NAYEON,,,,unmatched,2026-11-21,2026-12-02,no_master_match
-line,mi000000001a221995,NewJeans,NewJeans,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi000000001a221995,NewJeans,NewJeans,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi000000001a2368f7,NMIXX,NMIXX,artist_master.csv,JYP,confirmed,2026-08-19,2026-08-31,exact_name
 line,mi000000001a73ec2f,IVE,IVE,other_agency_master.csv,OTHER,confirmed,2026-09-27,2026-11-22,exact_name
-line,mi000000001ab0536c,IVE,IVE,other_agency_master.csv,OTHER,confirmed,2026-07-26,2026-12-14,exact_name
-line,mi000000001d2ef052,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi000000001ab0536c,IVE,IVE,other_agency_master.csv,OTHER,confirmed,2026-07-26,2026-12-15,exact_name
+line,mi000000001d2ef052,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi000000001dcfaa84,BOYNEXTDOOR,BOYNEXTDOOR,artist_master.csv,HYBE,confirmed,2026-08-18,2026-10-16,exact_name
-line,mi000000001e043448,ATEEZ,ATEEZ,other_agency_master.csv,OTHER,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi000000001e043448,ATEEZ,ATEEZ,other_agency_master.csv,OTHER,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi000000001f923535,NCT WISH,NCT WISH,artist_master.csv,SM,confirmed,2026-07-26,2026-11-16,exact_name
-line,mi000000001f9c7e6b,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi000000001f9c7e6b,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi000000001fd77393,n.SSign,,,,unmatched,2026-08-26,2026-10-10,no_master_match
 line,mi000000001fd81217,"Jung Kook, Latto",,,,unmatched,2026-07-26,2026-11-21,no_master_match
 line,mi00000000205b8484,BABYMONSTER,BABYMONSTER,artist_master.csv,YG,confirmed,2026-07-28,2026-11-06,exact_name
@@ -349,82 +349,83 @@ line,mi0000000020df8490,TWS,TWS,artist_master.csv,HYBE,confirmed,2026-08-04,2026
 line,mi0000000020f6c423,RIIZE,RIIZE,artist_master.csv,SM,confirmed,2026-07-27,2026-11-24,exact_name
 line,mi000000002122399d,YENA,YENA,other_agency_master.csv,OTHER,confirmed,2026-07-26,2026-08-07,chart+user
 line,mi00000000218b2362,ZEROBASEONE,ZEROBASEONE,other_agency_master.csv,OTHER,confirmed,2026-08-10,2026-09-03,exact_name
-line,mi00000000220540fc,ILLIT,ILLIT,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi00000000220540fc,ILLIT,ILLIT,artist_master.csv,HYBE,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi0000000022f97a7f,LISA,,,,unmatched,2026-09-09,2026-11-01,no_master_match
-line,mi00000000230ddd62,BABYMONSTER,BABYMONSTER,artist_master.csv,YG,confirmed,2026-07-26,2026-12-14,exact_name
+line,mi00000000230ddd62,BABYMONSTER,BABYMONSTER,artist_master.csv,YG,confirmed,2026-07-26,2026-12-15,exact_name
 line,mi0000000023353be7,tripleS,tripleS,other_agency_master.csv,OTHER,confirmed,2026-09-02,2026-11-08,exact_name
 line,mi0000000023ecb3e7,YEONJUN,,,,unmatched,2026-07-26,2026-07-29,no_master_match
 line,mi000000002438e74d,JENNIE,,,,unmatched,2026-07-29,2026-10-15,no_master_match
-line,mi00000000247459ef,ROSÉ & Bruno Mars,,,,unmatched,2026-07-26,2026-12-14,no_master_match
+line,mi00000000247459ef,ROSÉ & Bruno Mars,,,,unmatched,2026-07-26,2026-12-15,no_master_match
 line,mi0000000024928113,izna,izna,other_agency_master.csv,OTHER,confirmed,2026-11-26,2026-12-09,exact_name
 line,mi00000000249600cf,ROSÉ,,,,unmatched,2026-09-29,2026-10-29,no_master_match
 line,mi0000000025586737,PLAVE,PLAVE,other_agency_master.csv,OTHER,confirmed,2026-10-13,2026-10-28,exact_name
 line,mi00000000258f25d2,Hearts2Hearts,Hearts2Hearts,artist_master.csv,SM,confirmed,2026-07-26,2026-11-24,exact_name
-line,mi000000002742e075,"HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",,,,unmatched,2026-07-26,2026-12-14,no_master_match
-line,mi0000000027c645f7,CORTIS,CORTIS,artist_master.csv,HYBE,confirmed,2026-08-26,2026-12-14,exact_name
+line,mi000000002742e075,"HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",,,,unmatched,2026-07-26,2026-12-15,no_master_match
+line,mi0000000027c645f7,CORTIS,CORTIS,artist_master.csv,HYBE,confirmed,2026-08-26,2026-12-15,exact_name
 line,mi000000002834b50b,ONEW,,,,unmatched,2026-09-10,2026-09-19,no_master_match
 line,mi000000002839051d,Hearts2Hearts,Hearts2Hearts,artist_master.csv,SM,confirmed,2026-07-26,2026-11-27,exact_name
 line,mi0000000028f9abb3,ALPHA DRIVE ONE,,,,unmatched,2026-08-24,2026-09-25,no_master_match
 line,mi0000000029f1d62c,izna,izna,other_agency_master.csv,OTHER,confirmed,2026-09-03,2026-09-14,exact_name
-line,mi000000002a593eae,RESCENE,RESCENE,other_agency_master.csv,OTHER,confirmed,2026-08-14,2026-12-14,exact_name
+line,mi000000002a593eae,RESCENE,RESCENE,other_agency_master.csv,OTHER,confirmed,2026-08-14,2026-12-15,exact_name
 line,mi000000002af7642f,AND2BLE,,,,unmatched,2026-10-27,2026-11-05,no_master_match
 line,mi000000002b3a35d0,"LE SSERAFIM, ILLIT, KATSEYE",,,,unmatched,2026-07-28,2026-07-30,no_master_match
 line,mi000000002b4024a5,EVAN,,,,unmatched,2026-09-08,2026-09-14,no_master_match
-line,mi000000002b884bbc,SOYEON,,,,unmatched,2026-12-14,2026-12-14,no_master_match
+line,mi000000002b884bbc,SOYEON,,,,unmatched,2026-12-14,2026-12-15,no_master_match
 line,mi000000002bfd2958,"ILLIT, HANA",,,,unmatched,2026-07-27,2026-08-08,no_master_match
 line,mi000000002c4d4854,KiiiKiii,KiiiKiii,other_agency_master.csv,OTHER,confirmed,2026-08-11,2026-08-17,exact_name
 line,mi000000002c7d68ad,TUIDE,TUIDE,artist_master.csv,HYBE,confirmed,2026-08-27,2026-08-30,exact_name
-line,mi000000002d738bb5,"A2O, A2O LITE",,,,unmatched,2026-11-04,2026-12-14,no_master_match
-line,mi000000002e1a2419,"BESTie, BESTie",,,,unmatched,2026-11-20,2026-12-14,no_master_match
+line,mi000000002d738bb5,"A2O, A2O LITE",,,,unmatched,2026-11-04,2026-12-15,no_master_match
+line,mi000000002e1a2419,"BESTie, BESTie",,,,unmatched,2026-11-20,2026-12-15,no_master_match
 line,mi000000002e1a3f2f,"PLAVE, RIIZE",,,,unmatched,2026-12-02,2026-12-07,no_master_match
+line,mi000000002e2deae2,Ryosuke Yamada & JEONGHAN,,,,unmatched,2026-12-15,2026-12-15,no_master_match
 spaceshower,017504,CNBLUE,,,,unmatched,2026-09-04,2026-12-04,no_master_match
 spaceshower,020281,EXO,EXO,artist_master.csv,SM,confirmed,2026-08-28,2026-09-18,exact_name
-spaceshower,020394,BTS,BTS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,020394,BTS,BTS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,021927,SEVENTEEN,SEVENTEEN,artist_master.csv,HYBE,confirmed,2026-07-17,2026-09-18,exact_name
 spaceshower,021992,MONSTA X,,,,unmatched,2026-09-25,2026-10-09,no_master_match
 spaceshower,022033,TWICE,TWICE,artist_master.csv,JYP,confirmed,2026-09-11,2026-11-27,exact_name
 spaceshower,022154,BLACKPINK,BLACKPINK,artist_master.csv,YG,confirmed,2026-09-04,2026-09-18,exact_name
-spaceshower,022619,NCT 127,NCT 127,artist_master.csv,SM,confirmed,2026-09-18,2026-12-04,exact_name
-spaceshower,022963,JENNIE,,,,unmatched,2026-11-20,2026-12-11,no_master_match
-spaceshower,023125,TOMORROW X TOGETHER,TOMORROW X TOGETHER,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,022619,NCT 127,NCT 127,artist_master.csv,SM,confirmed,2026-09-18,2026-12-18,exact_name
+spaceshower,022963,JENNIE,,,,unmatched,2026-11-20,2026-12-18,no_master_match
+spaceshower,023125,TOMORROW X TOGETHER,TOMORROW X TOGETHER,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,023332,i-dle,i-dle,other_agency_master.csv,OTHER,confirmed,2026-07-31,2026-09-04,exact_name
 spaceshower,023354,ONEUS,ONEUS,other_agency_master.csv,OTHER,confirmed,2026-07-31,2026-08-21,exact_name
-spaceshower,023506,ATEEZ,ATEEZ,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,023639,Stray Kids,Stray Kids,artist_master.csv,JYP,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,023958,TREASURE,TREASURE,artist_master.csv,YG,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,023506,ATEEZ,ATEEZ,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,023639,Stray Kids,Stray Kids,artist_master.csv,JYP,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,023958,TREASURE,TREASURE,artist_master.csv,YG,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,024043,P1Harmony,P1Harmony,other_agency_master.csv,OTHER,confirmed,2026-08-28,2026-08-28,exact_name
-spaceshower,024052,ENHYPEN,ENHYPEN,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,024060,NCT DREAM,NCT DREAM,artist_master.csv,SM,confirmed,2026-09-11,2026-12-11,exact_name
+spaceshower,024052,ENHYPEN,ENHYPEN,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,024060,NCT DREAM,NCT DREAM,artist_master.csv,SM,confirmed,2026-09-11,2026-12-18,exact_name
 spaceshower,024061,WayV,WayV,artist_master.csv,SM,confirmed,2026-09-18,2026-10-02,exact_name
 spaceshower,024563,LISA,,,,unmatched,2026-11-13,2026-12-11,no_master_match
 spaceshower,024629,ITZY,ITZY,artist_master.csv,JYP,confirmed,2026-07-17,2026-09-18,exact_name
-spaceshower,024900,LE SSERAFIM,LE SSERAFIM,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,024926,IVE,IVE,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,024900,LE SSERAFIM,LE SSERAFIM,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,024926,IVE,IVE,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,025116,NMIXX,NMIXX,artist_master.csv,JYP,confirmed,2026-08-21,2026-09-18,exact_name
 spaceshower,025232,n.SSign,,,,unmatched,2026-10-16,2026-11-20,no_master_match
 spaceshower,025298,BOYNEXTDOOR,BOYNEXTDOOR,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-04,exact_name
-spaceshower,025310,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,025310,aespa,aespa,artist_master.csv,SM,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,025315,MISAMO,,,,unmatched,2026-07-17,2026-09-25,no_master_match
 spaceshower,025358,Jung Kook,,,,unmatched,2026-07-17,2026-07-17,no_master_match
 spaceshower,025369,ZEROBASEONE,ZEROBASEONE,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-11-13,exact_name
-spaceshower,025507,RIIZE,RIIZE,artist_master.csv,SM,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,025668,NCT WISH,NCT WISH,artist_master.csv,SM,confirmed,2026-07-17,2026-12-11,exact_name
-spaceshower,025726,ILLIT,ILLIT,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,025507,RIIZE,RIIZE,artist_master.csv,SM,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,025668,NCT WISH,NCT WISH,artist_master.csv,SM,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,025726,ILLIT,ILLIT,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,025737,BABYMONSTER,BABYMONSTER,artist_master.csv,YG,confirmed,2026-07-17,2026-12-11,exact_name
 spaceshower,025812,NEXZ,NEXZ,artist_master.csv,JYP,confirmed,2026-08-28,2026-10-23,exact_name
 spaceshower,025982,MEOVV,MEOVV,other_agency_master.csv,OTHER,confirmed,2026-07-24,2026-07-24,exact_name
 spaceshower,026001,YEONJUN,,,,unmatched,2026-07-31,2026-10-02,no_master_match
 spaceshower,026003,LIGHTSUM,,,,unmatched,2026-10-16,2026-10-23,no_master_match
-spaceshower,026093,izna,izna,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-11,chart+user
+spaceshower,026093,izna,izna,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-18,chart+user
 spaceshower,026203,KiiiKiii,KiiiKiii,other_agency_master.csv,OTHER,confirmed,2026-09-04,2026-11-27,exact_name
-spaceshower,026243,PLAVE,PLAVE,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-11,chart+user
-spaceshower,026406,TWS,TWS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-11,chart+user
-spaceshower,026486,CORTIS,CORTIS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-11-20,exact_name
-spaceshower,026520,Hearts2Hearts,Hearts2Hearts,artist_master.csv,SM,confirmed,2026-07-17,2026-12-11,exact_name
+spaceshower,026243,PLAVE,PLAVE,other_agency_master.csv,OTHER,confirmed,2026-07-17,2026-12-18,chart+user
+spaceshower,026406,TWS,TWS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,chart+user
+spaceshower,026486,CORTIS,CORTIS,artist_master.csv,HYBE,confirmed,2026-07-17,2026-12-18,exact_name
+spaceshower,026520,Hearts2Hearts,Hearts2Hearts,artist_master.csv,SM,confirmed,2026-07-17,2026-12-18,exact_name
 spaceshower,026579,KISS OF LIFE,,,,unmatched,2026-10-02,2026-10-23,no_master_match
 spaceshower,026649,DxS,,,,unmatched,2026-07-24,2026-07-24,no_master_match
-spaceshower,026823,ALPHA DRIVE ONE,,,,unmatched,2026-09-18,2026-12-11,no_master_match
-spaceshower,026824,AND2BLE,,,,unmatched,2026-07-17,2026-12-11,no_master_match
+spaceshower,026823,ALPHA DRIVE ONE,,,,unmatched,2026-09-18,2026-12-18,no_master_match
+spaceshower,026824,AND2BLE,,,,unmatched,2026-07-17,2026-12-18,no_master_match
 spaceshower,026825,FLARE U,,,,unmatched,2026-09-25,2026-11-27,no_master_match
 spaceshower,026826,XngHan&Xoul,,,,unmatched,2026-10-16,2026-11-06,no_master_match
 spaceshower,026844,EVAN,,,,unmatched,2026-09-25,2026-10-30,no_master_match
@@ -433,5 +434,5 @@ spaceshower,026866,VAYONN,,,,unmatched,2026-07-31,2026-08-21,no_master_match
 spaceshower,026929,KIHYUN,,,,unmatched,2026-09-25,2026-10-02,no_master_match
 spaceshower,026931,AEN,,,,unmatched,2026-10-02,2026-10-09,no_master_match
 spaceshower,026974,AmbiO,,,,unmatched,2026-11-06,2026-11-13,no_master_match
-spaceshower,026976,JxJ (SEVENTEEN),,,,unmatched,2026-11-13,2026-12-11,no_master_match
-spaceshower,026990,MAX CHANGMIN,,,,unmatched,2026-11-20,2026-12-04,no_master_match
+spaceshower,026976,JxJ (SEVENTEEN),,,,unmatched,2026-11-13,2026-12-18,no_master_match
+spaceshower,026990,MAX CHANGMIN,,,,unmatched,2026-11-20,2026-12-18,no_master_match
